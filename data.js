@@ -98,6 +98,7 @@ window.RECIPE_DATA = {
         "마요네즈",
         "케첩",
         "머스터드",
+        "칠리소스",
         "불닭소스",
         "돈까스/스테이크소스",
         "잼",
@@ -5719,6 +5720,43 @@ window.RECIPE_DATA = {
                 "간장"
             ],
             "description": "다시마로 숙성한 연어를 초밥밥 위에 올린 연어초밥."
+        },
+        {
+            "title": "새벽에 일어나 아침·점심·저녁 한 번에 만들기",
+            "link": "https://www.youtube.com/watch?v=GNo8aZCcvyY",
+            "category": "한식",
+            "ingredients": [
+                "밥(쌀)",
+                "닭고기",
+                "고구마",
+                "당근",
+                "계란",
+                "소금",
+                "어묵",
+                "양파",
+                "소시지",
+                "파프리카",
+                "당면",
+                "버섯",
+                "고추장",
+                "간장",
+                "굴소스",
+                "설탕",
+                "마늘",
+                "쪽파",
+                "참기름",
+                "깨",
+                "칠리소스",
+                "요거트",
+                "마요네즈",
+                "머스터드",
+                "후추",
+                "치즈",
+                "상추",
+                "토마토",
+                "애호박"
+            ],
+            "description": "압력솥으로 밥과 여러 반찬, 샌드위치, 닭누룽지죽을 한 번에 만드는 식사 준비."
         }
     ]
 };
@@ -6295,11 +6333,6 @@ window.GOOD_ITEM_DATA = {
         {
             "title": "일본 돈키호테 칼디 가기전에 이거 안보면 후회합니다",
             "link": "https://www.youtube.com/watch?v=NHvnLNUvzmQ",
-            "item_category": "기타"
-        },
-        {
-            "title": "모두가 탐내는 신박한 쿠팡추천템 세 가지",
-            "link": "https://www.youtube.com/watch?v=63wr0SAlCG0",
             "item_category": "기타"
         },
         {
@@ -7017,42 +7050,46 @@ window.BEAUTY_DATA = {
 
 window.EMART_LEAFLET_DATA = {
     "source_url": "https://eapp.emart.com/leaflet/leafletView_EL.do?trcknCode=main_leaflet&referer=https%3A%2F%2Feapp.emart.com%2Fwebapp%2Fproduct%2Fflyer%3Fnull",
-    "fetched_at": "2026-11-22T23:06:55+09:00",
+    "fetched_at": "2026-11-30T21:00:18+09:00",
     "image_urls": [
-        "https://stimg.emart.com/upload/news_leaflet/20261116_1048049_049.jpg"
+        "https://stimg.emart.com/upload/news_leaflet/20261123_1346005_023.jpg"
     ],
     "pages": [
         {
             "page": 1,
-            "image_url": "https://stimg.emart.com/upload/news_leaflet/20261116_1048049_049.jpg",
-            "text": "전단 1면 [ 우리가족 취향저격! 신선 먹거리 ] 행사기간 : 11.19(목) - 11.25(수) ※이미지컷입니다 파프리카 (3입/봉) (국내산) 2,984원 뱃살가득 참다랑어회 (240g/팩) (원산지 : 별도표기) 42,800원->29,960원 신세계포인트 적립 시 30% 할인 생굴 (250g/봉) (국산) 8,280원->4,140원 신세계포인트 적립 시 50% 할인 파머스픽 고당도 감귤/돌빌레 감귤 (2.5kg/박스) (각)(국내산) 16,980원->9,980원 신세계포인트 적립 시 7천원 할인 황금향 (4~8입/봉) (국내산) 13,980원->8,980원 신세계포인트 적립 시 5천원 할인 달링다운 와규 전품목 (냉장) (호주산 소고기) 달링다운 와규 WEEK ※MB8+ 가격상이 ※시즈닝팩 상품 제외 신세계포인트 적립 시 최대 50% 할인 달링다운 와규 윗등심살 (100g/냉장) (호주산 소고기) 달링다운 와규 WEEK 7,980원->3,990원 신세계포인트 적립 시 50% 할인 ※윗등심 외 전품목 신세계포인트 적립 시 40% 할인 < 이벤트 1 > 포장재 우수상품 구매하고 이마티콘 받자! ※행사기간 : 11.19(목) - 11.25(수) · 포장재 우수상품 : 이마트의 지속가능한 포장 가이드라인 '패키징 플레이북'을 기준으로 포장재의 우수성을 인정받은 A등급 상품 입니다. · 참여방법 : ① 이마트에서?포장재?우수상품 1만원?이상?결제하기 ② QR코드?스캔?후?이마트앱 이벤트?페이지?응모하기 ③ 응모고객?추첨을?통한?경품?증정 ※이마트앱?이벤트?페이지?응모?필수??※결제?시?신세계포인트?적립?필수 ※단일 영수증 기준 (이벤트 기간 내 중복 추첨 가능, 단 ID 당 1일 1회) ※더 많은 포장재 우수상품을 이마트앱에서 확인하세요\" < 이벤트 2 > 문자수신 동의 ON? 연말선물 스위치 ON! · 응모기간 : 11.20(금) - 12.20(일) · 당첨?발표?및?혜택?지급?:?12.24(목) · 참여?방법?:??신세계포인트?앱?이벤트?페이지에서 문자?수신?동의하고?응모하기 <혜택1> 신세계포인트?100P?즉시?지급 <혜택2> 신세계·아웃백·CGV·파리바게트 올리브영·교보문고?기프트카드?추첨?지급 ※자세한 내용은 신세계포인트 앱에서 확인하세요"
+            "image_url": "https://stimg.emart.com/upload/news_leaflet/20261123_1346005_023.jpg",
+            "text": "전단 1면 [ 이번 주 식탁 치트키 ] 행사기간 : 11.26(목) - 12.2(수) ※이미지컷입니다 국내산 삼겹살/목심 (100g/냉장) (각)(돼지고기) ※칼집/대패/슬림 가격상이 ※브랜드돈육/제주권역 제외 2,280원 \"광어·참돔·연어 모둠회 (360g/팩) (원산지 : 별도표기) 42,800원->34,800원 신세계포인트 적립 시 8천원 할인\" 모위 생연어회 (300g) (캐나다산) 19,980원->12,980원 신세계포인트 적립 시 7천원 할인 모둠쌈 (팩) (국내산) 5,980원->2,980원 신세계포인트 적립 시 3천원 할인 딸기 (500g/팩) (국내산) ※조기품절 가능 행사기간 : 11.26(목) - 11.29(일), 4일간! 신세계포인트 적립 시 6천원 할인 KING 빠삭 후라이드치킨 (마리/팩) NEW (계육 원산지 : 국내산) 행사기간 : 11.26(목) - 11.29(일), 4일간! 13,980원->9,980원 신세계포인트 적립 시 4천원 할인 [ 미리 준비하는 크리스마스 ] 행사기간 : 11.26(목) - 12.2(수) ※이미지컷입니다 크리스마스 LED 트리 3종 (120cm/150cm/180cm) 69,000/99,000/139,000->55,200/79,200/111,200원 신세계포인트 적립 시 20% 할인 미니 스노우볼 티컵 (각) 4,900원->3,920원 신세계포인트 적립 시 20% 할인 원터치 팝업 트리 (150cm) 99,000원->79,200원 신세계포인트 적립 시 20% 할인 < 이벤트 > 2026년 신세계포인트 실적 확인하고 연말 어워즈 도전하자! ※자세한 내용은 신세계포인트 앱 이벤트 페이지에서 확인하세요 · 응모기간 : ~12.20(일) · 당첨발표 : 2026.12.29(화) · 참여방법 : 신세계포인트 앱에서 응모하기 ※응모 시 마케팅 활용 동의 및 문자 수신 동의 필수 ① 명예의 전당 - 방문 브랜드 수 / 가맹점 구매금액 / (구매) 적립 횟수 각 TOP 10 (10명) 총 30명 : 신세계상품권 20만원 ② 개근상 - 출석체크와 럭키 룰렛 완료한 고객님 전원 : 신세계포인트 1,000점 ③ 보너스 이벤트 - 응모 종료일까지 조건 중 2개 이상 충족 시 추첨을 통해 포인트 증정 : 신세계포인트 50,000P(20명) / 10,000P(300명)"
         }
     ],
     "llm_food_items": [
-        "파프리카",
-        "뱃살가득 참다랑어회",
-        "생굴",
-        "파머스픽 고당도 감귤",
-        "돌빌레 감귤",
-        "황금향",
-        "달링다운 와규 전품목",
-        "달링다운 와규 윗등심살"
+        "국내산 삼겹살/목심",
+        "광어·참돔·연어 모둠회",
+        "모위 생연어회",
+        "모둠쌈",
+        "딸기",
+        "KING 빠삭 후라이드치킨"
     ],
     "matched_ingredients": [
         {
-            "name": "소고기",
+            "name": "돼지고기",
             "pages": [
                 1
             ]
         },
         {
-            "name": "참치",
+            "name": "닭고기",
             "pages": [
                 1
             ]
         },
         {
-            "name": "파프리카",
+            "name": "연어",
+            "pages": [
+                1
+            ]
+        },
+        {
+            "name": "딸기",
             "pages": [
                 1
             ]
@@ -7060,21 +7097,28 @@ window.EMART_LEAFLET_DATA = {
     ],
     "recommended_ingredients": [
         {
-            "name": "소고기",
+            "name": "돼지고기",
             "pages": [
                 1
             ],
-            "recipe_count": 44
+            "recipe_count": 55
         },
         {
-            "name": "참치",
+            "name": "닭고기",
             "pages": [
                 1
             ],
-            "recipe_count": 18
+            "recipe_count": 45
         },
         {
-            "name": "파프리카",
+            "name": "딸기",
+            "pages": [
+                1
+            ],
+            "recipe_count": 9
+        },
+        {
+            "name": "연어",
             "pages": [
                 1
             ],
@@ -7083,143 +7127,208 @@ window.EMART_LEAFLET_DATA = {
     ],
     "recommended_recipes": [
         {
-            "title": "만오천원으로 일주일 반찬 만들었어요🤍 #집밥 #요리 #레시피",
-            "link": "https://www.youtube.com/watch?v=jXeMq9LME8U",
+            "title": "❌첨가물 NO❌ 참소스 레시피 👩🏻‍🍳저장 필수👩🏻‍🍳     #참소스 #소스 #드레싱 #마놉레시피 #삼겹살 #항정살 #집밥 #자취요리 #kfood #저메추 #한식",
+            "link": "https://www.youtube.com/watch?v=ufl706ECdvM",
             "category": "한식",
             "ingredients": [
-                "양배추",
-                "어묵",
-                "버섯",
-                "소시지",
-                "파프리카",
-                "감자",
-                "게맛살(크래미)",
-                "두부",
-                "계란",
-                "설탕",
                 "간장",
-                "양파",
-                "청양고추",
-                "대파",
-                "깨",
-                "참기름",
-                "맛술",
-                "마늘",
-                "밀가루",
-                "소금",
-                "식용유",
-                "케첩",
                 "식초",
-                "마요네즈",
-                "머스터드",
-                "레몬(레몬즙)",
-                "후추",
-                "참치",
-                "고추장",
-                "고춧가루"
-            ],
-            "matched_ingredients": [
-                "파프리카",
-                "참치"
-            ],
-            "match_count": 2
-        },
-        {
-            "title": "2만원으로 장봐서 추석음식 5가지 만들기",
-            "link": "https://www.youtube.com/watch?v=bBZziustQrQ",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "무",
-                "돼지고기",
-                "당근",
-                "부추",
-                "파프리카",
-                "버섯",
-                "콩나물/숙주",
-                "두부",
-                "마늘",
-                "대파",
-                "다시마",
-                "후추",
-                "양파",
-                "간장",
-                "소금",
-                "계란",
-                "식용유",
-                "당면",
-                "참기름",
-                "설탕"
-            ],
-            "matched_ingredients": [
-                "소고기",
-                "파프리카"
-            ],
-            "match_count": 2
-        },
-        {
-            "title": "아침 3층 탑 : 김치찌개, 계란찜, 불고기 #bearwife",
-            "link": "https://www.youtube.com/watch?v=8avNuAJ9k8E",
-            "category": "한식",
-            "ingredients": [
-                "김치",
-                "참치",
-                "양파",
-                "대파",
-                "고춧가루",
-                "계란",
-                "소금",
-                "맛술",
-                "소고기",
-                "당면",
-                "버섯",
-                "간장",
                 "설탕",
-                "마늘",
-                "후추",
-                "참기름",
-                "깨"
+                "돼지고기",
+                "닭고기",
+                "양파"
             ],
             "matched_ingredients": [
-                "참치",
-                "소고기"
+                "돼지고기",
+                "닭고기"
             ],
             "match_count": 2
         },
         {
-            "title": "⭐1990만⭐요즘 난리난 밥도둑 극락 캔참치 레시피",
-            "link": "https://www.youtube.com/watch?v=MWJumz6syok",
+            "title": "자취생 환장하는 간편식",
+            "link": "https://www.youtube.com/watch?v=etr3NIZDtNw",
+            "category": "기타",
+            "ingredients": [
+                "돼지고기",
+                "닭고기",
+                "치즈",
+                "파스타면",
+                "소고기",
+                "밥(쌀)"
+            ],
+            "matched_ingredients": [
+                "돼지고기",
+                "닭고기"
+            ],
+            "match_count": 2
+        },
+        {
+            "title": "전자레인지 퀄 맞아? #식비절약 #맛보장",
+            "link": "https://www.youtube.com/watch?v=qhyCA9f6SuQ",
             "category": "한식",
             "ingredients": [
-                "참치",
-                "간장",
+                "부추",
+                "대파",
+                "닭고기",
+                "돼지고기",
+                "두부",
+                "버섯",
+                "당근",
+                "김치",
+                "맛술",
+                "소금",
                 "후추",
+                "고춧가루",
                 "마늘",
-                "청양고추",
+                "된장",
+                "간장",
+                "굴소스",
+                "설탕",
+                "식용유",
                 "참기름",
                 "깨",
-                "밥(쌀)",
-                "상추",
-                "양배추"
+                "당면"
             ],
             "matched_ingredients": [
-                "참치"
+                "닭고기",
+                "돼지고기"
+            ],
+            "match_count": 2
+        },
+        {
+            "title": "제발 삼겹살 굽지마세요.",
+            "link": "https://www.youtube.com/watch?v=ZIh9QzSHyBg",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "5분이면 만드는 초간단 갈비탕🤎",
-            "link": "https://www.youtube.com/watch?v=AImzCH4NOj4",
-            "category": "한식",
+            "title": "홈베이킹할 때 끝까지 포기하면 안되는 이유",
+            "link": "https://www.youtube.com/watch?v=QPWElsrbx78",
+            "category": "디저트",
             "ingredients": [
-                "소고기",
-                "굴소스",
-                "간장",
-                "당면",
-                "대파"
+                "버터",
+                "초콜릿",
+                "생크림",
+                "녹차가루(말차)",
+                "계란",
+                "딸기"
             ],
             "matched_ingredients": [
-                "소고기"
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "크리스마스 케이크 만드는데 도파민이 터지는 이유",
+            "link": "https://www.youtube.com/watch?v=8KIUiIx5_NY",
+            "category": "디저트",
+            "ingredients": [
+                "생크림",
+                "녹차가루(말차)",
+                "설탕",
+                "딸기"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "이제 치킨 시켜 먹지 마세요! 집에서 10분이면 끝🍗| Don’t Order Grilled Chicken Again!  Make This at Home in 10 Minutes!",
+            "link": "https://www.youtube.com/watch?v=Qm8e8QIXo1Y",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "버터",
+                "간장"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "편스토랑 윤유선 무수분 대파 삼겹 수육 #삼겹대파수육 #무수분수육 #윤유선수육 #편스토랑레시피 #대파수육 #밀푀유수육 #삼겹살레시피 #요리숏츠 #집들이음식추천 #홈파티요리",
+            "link": "https://www.youtube.com/watch?v=mk_vPI4Ufis",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "대파",
+                "양파",
+                "마늘",
+                "소금",
+                "후추",
+                "맛술",
+                "된장",
+                "고추장",
+                "간장",
+                "설탕",
+                "고춧가루",
+                "청양고추",
+                "참기름",
+                "깨",
+                "양배추",
+                "깻잎"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "커피로 칵테일을 만들면?",
+            "link": "https://www.youtube.com/watch?v=V1RGmePA30o",
+            "category": "기타",
+            "ingredients": [
+                "딸기",
+                "생크림",
+                "소금"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "저당 초코 딸기 생크림 케이크 #shorts",
+            "link": "https://www.youtube.com/watch?v=spnMvSr9GWA",
+            "category": "디저트",
+            "ingredients": [
+                "계란",
+                "견과류(아몬드/호두)",
+                "코코아파우더",
+                "소금",
+                "생크림",
+                "초콜릿",
+                "딸기"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "전자레인지로 10분만에 만드는 초간단 수육🤍 꼭 해보세요!!🤤",
+            "link": "https://www.youtube.com/watch?v=06mcFI-_gTU",
+            "category": "한식",
+            "ingredients": [
+                "대파",
+                "돼지고기",
+                "양파",
+                "마늘",
+                "소금",
+                "후추",
+                "맛술",
+                "김치"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
             ],
             "match_count": 1
         },
@@ -7251,68 +7360,21 @@ window.EMART_LEAFLET_DATA = {
                 "치즈"
             ],
             "matched_ingredients": [
-                "소고기"
+                "연어"
             ],
             "match_count": 1
         },
         {
-            "title": "매년 먹는 우리집 보약 2탄 #레시피",
-            "link": "https://www.youtube.com/watch?v=gFv4kNK8yEw",
+            "title": "정승제 생선님의 '삼겹살 맛있게 굽는 법'",
+            "link": "https://www.youtube.com/watch?v=f8iu35r5RUY",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "대파",
-                "버섯",
+                "돼지고기",
                 "마늘",
-                "소금",
-                "당면",
-                "간장",
-                "식초",
-                "설탕",
-                "후추"
+                "상추"
             ],
             "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "김밥 그냥 싸지 마세요✨",
-            "link": "https://www.youtube.com/watch?v=P8JDIVgCaJk",
-            "category": "한식",
-            "ingredients": [
-                "김",
-                "참치",
-                "김치",
-                "치즈",
-                "마요네즈",
-                "계란",
-                "깻잎",
-                "참기름",
-                "깨"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "코스트코 다짐육 활용 얼큰한 대파 소고기 국밥",
-            "link": "https://www.youtube.com/watch?v=u5siuMHZ6bE",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "대파",
-                "감자",
-                "마늘",
-                "고춧가루",
-                "간장",
-                "계란",
-                "당면",
-                "소금"
-            ],
-            "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
@@ -7347,48 +7409,50 @@ window.EMART_LEAFLET_DATA = {
                 "식용유"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "명절만 되면 이거 몇통씩 쟁여둬요 #레시피 #참치캔",
-            "link": "https://www.youtube.com/watch?v=Je8AIrq-1xI",
+            "title": "갓성비 좋고 맛 좋고 만들긴 쉽고! #다이어트식단 #직장인도시락",
+            "link": "https://www.youtube.com/watch?v=mzbtBWykhn4",
+            "category": "일식",
+            "ingredients": [
+                "연어"
+            ],
+            "matched_ingredients": [
+                "연어"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "치킨 이렇게 쉬운거였어? 기름에 안 튀겨도 진짜 바삭바삭! 교촌치킨 만들기!!!",
+            "link": "https://www.youtube.com/watch?v=nh8DXVopplU",
             "category": "한식",
             "ingredients": [
-                "참치",
-                "양파",
-                "대파",
-                "청양고추",
-                "깻잎",
+                "닭고기",
+                "부침/튀김가루",
+                "전분가루",
+                "식용유",
                 "간장",
-                "참기름",
-                "소금",
-                "후추",
-                "깨",
+                "식초",
+                "설탕",
                 "마늘"
             ],
             "matched_ingredients": [
-                "참치"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "⭐️50만뷰⭐️마늘갈비 5만원으로 7인분은 밖에서 못사먹어요ㅠㅠ #황금레시피",
-            "link": "https://www.youtube.com/watch?v=PTyyy8IcIUU",
+            "title": "삼겹살 대박으로 굽는방법",
+            "link": "https://www.youtube.com/watch?v=jaxM-7EIXv0",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "마늘",
-                "간장",
-                "굴소스",
-                "맛술",
-                "설탕",
-                "후추",
-                "참기름"
+                "돼지고기"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
@@ -7411,603 +7475,914 @@ window.EMART_LEAFLET_DATA = {
                 "소고기"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "⭐️150만뷰⭐️ 쿠팡에서 3만원대로 외식느낌 일주일집밥! #가성비 #식비절약 #쿠팡추천",
-            "link": "https://www.youtube.com/watch?v=1PLVrEMn17Q",
+            "title": "다 때려넣고 끓이면 끝",
+            "link": "https://www.youtube.com/watch?v=oWpcBXzFti0",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "깻잎",
-                "콩나물/숙주",
-                "버섯",
-                "계란",
-                "양배추",
-                "대파",
-                "김",
-                "고추장",
-                "고춧가루",
-                "맛술",
-                "간장",
-                "설탕",
-                "마늘",
-                "참기름",
-                "후추",
-                "깨",
-                "쪽파",
-                "청양고추",
-                "밥(쌀)",
-                "레몬(레몬즙)"
+                "돼지고기"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "불 쓰기 귀찮을 때 만드는 양푼이 참치비빔밥",
-            "link": "https://www.youtube.com/watch?v=5DhHNXKnKCk",
+            "title": "초간단 콜라수육 여러가지 방법중 최고👍딱 3가지만 넣어 주세요",
+            "link": "https://www.youtube.com/watch?v=XkSeB-mlGg0",
             "category": "한식",
-            "ingredients": [
-                "참치",
-                "상추",
-                "깻잎",
-                "계란",
-                "고추장",
-                "고춧가루",
-                "설탕",
-                "간장",
-                "참기름",
-                "깨"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "🔥라이스 페이퍼 육전🥩",
-            "link": "https://www.youtube.com/watch?v=4XeeqEcWObI",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "라이스페이퍼",
-                "소금",
-                "후추"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "주머니 무거워지는 레시피",
-            "link": "https://www.youtube.com/watch?v=90sO7IqfGvo",
-            "category": "기타",
-            "ingredients": [
-                "참치",
-                "멸치",
-                "굴소스"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "📍삼각김밥 틀없이 쉽고 빠르게 만드는 방법!! 이것만 알면 너무 쉽다",
-            "link": "https://www.youtube.com/watch?v=cdJlhNzsakE",
-            "category": "한식",
-            "ingredients": [
-                "밥(쌀)",
-                "참기름",
-                "소금",
-                "깨",
-                "김",
-                "깻잎",
-                "치즈",
-                "참치",
-                "마요네즈",
-                "계란",
-                "당근"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "마녀스프 진작 이렇게 만들걸!!",
-            "link": "https://www.youtube.com/watch?v=uSaZlORlC3Y",
-            "category": "양식",
-            "ingredients": [
-                "소고기",
-                "감자",
-                "양배추",
-                "토마토",
-                "버터",
-                "소금",
-                "치즈"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "전자레인지 1급 조리사의 두부 요리",
-            "link": "https://www.youtube.com/watch?v=0qHkolJuuIo",
-            "category": "한식",
-            "ingredients": [
-                "두부",
-                "참치",
-                "계란",
-                "간장",
-                "참기름",
-                "고춧가루",
-                "마늘",
-                "대파",
-                "청양고추"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "9키로 빠지게 해준 초간단! 오이 참치 비빔밥🍽️ #다이어트레시피 #다이어트식단",
-            "link": "https://www.youtube.com/watch?v=bnILiNrGZLA",
-            "category": "한식",
-            "ingredients": [
-                "오이",
-                "참치"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "누구나 할수있는 세상 쉬운 육개장 👍가족들이 육개장 전문점 차리라고하네요. 강쉪",
-            "link": "https://www.youtube.com/watch?v=Q2yI-c4eD04",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "대파",
-                "버섯",
-                "콩나물/숙주",
-                "마늘",
-                "계란",
-                "참기름",
-                "식용유",
-                "고춧가루",
-                "간장",
-                "소금",
-                "후추"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "이렇게 큰데 살이 안 찐다고?",
-            "link": "https://www.youtube.com/watch?v=Qainy0nGvH8",
-            "category": "한식",
-            "ingredients": [
-                "참치",
-                "김치",
-                "치즈",
-                "밥(쌀)",
-                "두부",
-                "김",
-                "마요네즈",
-                "소금"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "참치는 이렇게 먹는 겁니다",
-            "link": "https://www.youtube.com/watch?v=IdhwC8WefBE",
-            "category": "한식",
-            "ingredients": [
-                "참치",
-                "계란",
-                "식초"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "자취생 환장하는 간편식",
-            "link": "https://www.youtube.com/watch?v=etr3NIZDtNw",
-            "category": "기타",
             "ingredients": [
                 "돼지고기",
-                "닭고기",
-                "치즈",
-                "파스타면",
-                "소고기",
-                "밥(쌀)"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "요리가 필요없는 캠핑음식ㅋ",
-            "link": "https://www.youtube.com/watch?v=r7BT1EldrXU",
-            "category": "기타",
-            "ingredients": [
-                "치즈",
-                "버섯",
-                "참치",
-                "마요네즈",
-                "옥수수콘(스위트콘)",
-                "버터"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "찬밥으로 5분컷! 꼬수움폭발 미역참치솥밥 🍚저장필수🍚    #솥밥 #참치솥밥 #집밥 #참치 #마놉레시피#미역 #한그릇요리 #쉬운레시피 #쉬운요리#간단요리 #간단레시피 #한식",
-            "link": "https://www.youtube.com/watch?v=mu_i3IX_hJ4",
-            "category": "한식",
-            "ingredients": [
-                "미역",
-                "참치",
-                "밥(쌀)",
-                "식용유",
-                "참기름",
+                "간장",
+                "계란",
                 "깨"
             ],
             "matched_ingredients": [
-                "참치"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "실패 없는 n년차 주부의 필살기, 우삼겹 파스타🍝 #초간단레시피",
-            "link": "https://www.youtube.com/watch?v=VZ2FNAlu7pc",
-            "category": "양식",
+            "title": "시골쥐 부부의 최애 안주 #레시피",
+            "link": "https://www.youtube.com/watch?v=zwBcJYC_0og",
+            "category": "한식",
             "ingredients": [
-                "소고기",
-                "파스타면",
+                "돼지고기",
+                "양파",
+                "김치",
                 "마늘",
-                "간장",
-                "굴소스",
-                "소금",
-                "후추",
-                "치즈"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "이거 간이 딱 좋아요 #우삼겹 숙주볶음",
-            "link": "https://www.youtube.com/watch?v=FPIWgyCshrQ",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "콩나물/숙주"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "한끼 2000원 불고기 대량생산 #바싹불고기 #언양불고기 #방학메뉴 #메인요리",
-            "link": "https://www.youtube.com/watch?v=IPaYY_bL5GM",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "대파",
-                "간장",
-                "설탕",
-                "굴소스",
                 "참기름",
-                "마늘",
+                "깨",
+                "간장",
+                "굴소스",
                 "맛술"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "셰프 정호영의 초간단 밥도둑 차돌된장술밥",
-            "link": "https://www.youtube.com/watch?v=QFdYGsxeFHU",
+            "title": "10년째 복날이면 만들어먹는 이북식 찜닭! 맛보장 레시피",
+            "link": "https://www.youtube.com/watch?v=U-TP7rTxs1c",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "두부",
-                "애호박",
-                "양파",
-                "대파",
-                "마늘",
-                "된장",
-                "고추장",
-                "고춧가루",
-                "굴소스",
-                "밥(쌀)"
+                "닭고기"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "대용량 다짐육으로 방학메뉴 돌려막기!!!",
-            "link": "https://www.youtube.com/watch?v=Fku3d1BK1Vg",
-            "category": "기타",
-            "ingredients": [
-                "소고기",
-                "양파",
-                "대파",
-                "버섯",
-                "다시마",
-                "마늘",
-                "간장",
-                "식용유",
-                "설탕",
-                "맛술",
-                "버터",
-                "당근",
-                "감자",
-                "케첩",
-                "돈까스/스테이크소스",
-                "고춧가루",
-                "부추",
-                "김",
-                "계란",
-                "또띠아",
-                "치즈",
-                "굴소스",
-                "후추",
-                "깨"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "감자탕 사장님 죄송합니다",
-            "link": "https://www.youtube.com/watch?v=pqYWdE849U0",
+            "title": "물 한방울 없이 만드는 대파수육(feat.김치 예쁘게 써는 꿀팁)",
+            "link": "https://www.youtube.com/watch?v=1U9FP3QOz5U",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "감자",
-                "깻잎",
-                "청양고추",
-                "된장",
-                "고춧가루",
-                "마늘",
-                "간장",
-                "후추",
+                "돼지고기",
+                "대파",
                 "김치"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "맛있어서 3일 연속으로 먹은 차돌 양배추 파스타💛 요즘 만들어 먹은 음식 중 1등 👑 #집밥 #차돌박이 #양배추 #양배추요리 #파스타 #집밥레시피 #야식추천 #먹방 #브이로그",
-            "link": "https://www.youtube.com/watch?v=vXADiYQThVs",
+            "title": "[⭐️600만⭐️]이지혜님도 극찬한, 전설의 제육볶음🔥",
+            "link": "https://www.youtube.com/watch?v=VuS3A_wvM1c",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "양파",
+                "대파",
+                "간장",
+                "고춧가루",
+                "맛술",
+                "마늘",
+                "고추장",
+                "굴소스",
+                "설탕",
+                "식용유"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "삼겹살 요리 1티어",
+            "link": "https://www.youtube.com/watch?v=wUWTdVLxi0M",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "대파",
+                "간장",
+                "설탕",
+                "계란"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "라면만큼 쉬운 레시피",
+            "link": "https://www.youtube.com/watch?v=eU6VoHNUTlM",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "후기 반응 제일 좋은 닭도리탕",
+            "link": "https://www.youtube.com/watch?v=hK8N_mcDzXo",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "간장",
+                "고춧가루",
+                "설탕",
+                "맛술",
+                "마늘",
+                "고추장",
+                "감자",
+                "양파",
+                "청양고추",
+                "대파",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "남편이 저보고 진~짜 잘한대요 #닭볶음탕",
+            "link": "https://www.youtube.com/watch?v=gDrmDXjYbfE",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "대파",
+                "양파",
+                "청양고추",
+                "고춧가루",
+                "설탕",
+                "마늘",
+                "고추장",
+                "간장",
+                "맛술",
+                "후추",
+                "감자"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "삼겹살을 에프에 돌리면..?",
+            "link": "https://www.youtube.com/watch?v=g3s3odPfJoc",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "온가족이 양파를 맛있게 먹을수있는 레시피 데리야끼#삼겹도넛링",
+            "link": "https://www.youtube.com/watch?v=BMPMG5DcKFg",
+            "category": "디저트",
+            "ingredients": [
+                "돼지고기",
+                "양파",
+                "전분가루",
+                "소금",
+                "후추",
+                "간장"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "그동안 왜 사 먹은걸까? 모두가 극찬한 초간단 샐러드 파스타 만들기",
+            "link": "https://www.youtube.com/watch?v=XZvZV_bqX7c",
             "category": "양식",
             "ingredients": [
-                "소고기",
-                "양배추",
                 "파스타면",
+                "양파",
+                "토마토",
+                "닭고기",
+                "새우",
+                "옥수수콘(스위트콘)",
+                "간장",
+                "굴소스",
+                "식초",
+                "레몬(레몬즙)",
+                "마늘",
+                "참기름",
+                "머스터드",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "0칼로리 치킨 2탄",
+            "link": "https://www.youtube.com/watch?v=g1rcB1qCMRw",
+            "category": "기타",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "No설탕No밀가루 근데 호텔맛 #shorts",
+            "link": "https://www.youtube.com/watch?v=WQ_7B0KrZwQ",
+            "category": "디저트",
+            "ingredients": [
+                "견과류(아몬드/호두)",
+                "코코아파우더",
+                "소금",
+                "생크림",
+                "계란",
+                "초콜릿",
+                "딸기"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "-11kg 감량 초간단 저녁. 다이어트 토마토 스프",
+            "link": "https://www.youtube.com/watch?v=2kYP3G4Yjtw",
+            "category": "양식",
+            "ingredients": [
+                "토마토",
+                "마늘",
+                "소금",
+                "후추",
+                "닭고기",
+                "두부",
+                "소시지",
+                "치즈"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "두달 -10kg 오트밀 닭죽⭐️ #다이어트식단 #레시피 #다이어트 #오트밀 #오트밀레시피",
+            "link": "https://www.youtube.com/watch?v=MroIOhV1DVE",
+            "category": "한식",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "조회수 난리난 이연복 청경채 다이어터 버전",
+            "link": "https://www.youtube.com/watch?v=rtI6EA59uPw",
+            "category": "중식",
+            "ingredients": [
+                "돼지고기",
+                "새우"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "닭가슴살 쌈장 비빔밥은 안질려요",
+            "link": "https://www.youtube.com/watch?v=Bi7U4a8-3Es",
+            "category": "한식",
+            "ingredients": [
+                "양배추",
+                "닭고기",
+                "부추",
+                "고추장",
+                "된장",
+                "마늘",
+                "참기름",
+                "깨"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "평생 써먹는 돈테키",
+            "link": "https://www.youtube.com/watch?v=yskX_Fh1aYo",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "소금",
+                "후추",
+                "밀가루",
+                "전분가루",
+                "간장",
+                "설탕",
+                "마늘",
+                "버터",
+                "식용유"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "도쿄에서 두꺼운 돈카츠를 주문하면 생기는 일",
+            "link": "https://www.youtube.com/watch?v=cxUFo91vCWs",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "계란",
+                "밥(쌀)"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "식욕 잃은 초딩이 인생 돼지고기라고 했던 도시락 반찬😭오쿠라 묘가🥗두부밥🍚미소☺️돼지🐷심지어 두부도 귀여워야 하는 나라😅일본 #초등학생 #남편 #도시락싸기",
+            "link": "https://www.youtube.com/watch?v=vrQ26D89hDg",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "두부",
+                "밥(쌀)"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "안 보면 평생 후회하는 궁극의 돈까스",
+            "link": "https://www.youtube.com/watch?v=e673Tbym_9M",
+            "category": "양식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "이게 가능하다고? #다이어터 #유지어터식단 #다이어트레시피",
+            "link": "https://www.youtube.com/watch?v=2JMj8qlkyXg",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "다이어트 허니콤보",
+            "link": "https://www.youtube.com/watch?v=2SmpdTPiAfQ",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "라이스페이퍼",
+                "간장",
+                "굴소스",
+                "마늘"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "일본 편의점 컵라면 베스트 7 - 가격 정보 등 댓글 확인 #일본편의점 #일본컵라면 #일본편의점추천 #일본간식 #일본세븐일레븐 #일본패밀리마트 #일본여행 #오사카여행 #도쿄여행",
+            "link": "https://www.youtube.com/watch?v=M4t-Qz4AU_k",
+            "category": "일식",
+            "ingredients": [
+                "라면",
+                "마요네즈",
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "치킨생각날때 대파 닭구이.밥이랑 먹으면 진짜 기가  막혀요.",
+            "link": "https://www.youtube.com/watch?v=ZyCY8M3eOB8",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
                 "대파",
+                "굴소스",
+                "돈까스/스테이크소스",
+                "밥(쌀)"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "배달보다 빠른데 맛있기까지? 초간단 수육",
+            "link": "https://www.youtube.com/watch?v=QrF2-IOQ8T4",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "양파",
+                "대파",
+                "마늘",
+                "소금",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "오늘같이 추운 날엔, 돼지감자짜글이",
+            "link": "https://www.youtube.com/watch?v=NkKD_kP-zpk",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "감자",
+                "대파",
+                "청양고추",
+                "된장",
+                "고추장",
+                "고춧가루",
+                "간장",
+                "맛술",
+                "설탕",
                 "마늘",
                 "후추"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "솔직히 육회는 사먹을 필요가 없어요",
-            "link": "https://www.youtube.com/watch?v=PLTMsE4MumA",
+            "title": "15분컷 반죽 안하는 치킨",
+            "link": "https://www.youtube.com/watch?v=cbcxKfAg8Bs",
             "category": "한식",
             "ingredients": [
-                "소고기"
+                "닭고기",
+                "전분가루",
+                "식용유",
+                "간장",
+                "마늘",
+                "소금",
+                "후추"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "#배달비,외식비이걸로 줄였어요#안쓰럽게컵라면먹지마#밀프랩#밀프랩용기",
-            "link": "https://www.youtube.com/watch?v=SSDUJHxo-64",
+            "title": "삼겹살과 부추는 꼭 이렇게 드세요 #레시피",
+            "link": "https://www.youtube.com/watch?v=DSpPPKyFClM",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "콩나물/숙주",
-                "양배추",
-                "버섯",
-                "간장",
-                "맛술",
-                "설탕",
+                "부추",
+                "돼지고기",
                 "마늘",
                 "식초",
-                "청양고추",
-                "고추장",
-                "고춧가루",
-                "김치",
-                "애호박",
+                "소금",
+                "간장",
                 "깨"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "밀프랩 1등 메뉴 불고기브리또",
-            "link": "https://www.youtube.com/watch?v=dbZNLanRBuA",
+            "title": "한입 먹는순간 몸 싹 풀립니다",
+            "link": "https://www.youtube.com/watch?v=mqO_A3P-Ej0",
             "category": "양식",
             "ingredients": [
-                "소고기",
-                "옥수수콘(스위트콘)",
-                "치즈",
-                "버터",
+                "닭고기",
+                "양파",
+                "감자",
+                "당근",
+                "버섯",
+                "맛술",
+                "설탕",
+                "마늘",
                 "간장",
+                "고춧가루",
+                "고추장",
+                "소금",
                 "후추",
-                "또띠아",
+                "청양고추",
+                "치즈"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "어남선생 류수영 갈비치킨 레시피 #어남선생레시피 #치킨레시피 #편스토랑레시피 #kfood",
+            "link": "https://www.youtube.com/watch?v=vGRRqbjfPk8",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "소금",
+                "마늘",
+                "대파",
+                "설탕",
+                "간장",
+                "굴소스"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "서가앤쿡 느낌 그대로, 집에서 만드는 목살 스테이크|🥩 Pork Neck Steak – SEOGA&COOK Style, Made at Home",
+            "link": "https://www.youtube.com/watch?v=1uDNoAzBWwY",
+            "category": "양식",
+            "ingredients": [
+                "돼지고기",
+                "소금",
+                "식용유",
+                "마늘",
+                "돈까스/스테이크소스",
+                "굴소스",
+                "설탕",
+                "맛술",
+                "버터"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "많은 분들이 좋아해주신 제육볶음 레시피",
+            "link": "https://www.youtube.com/watch?v=PlLBBlFEmLg",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "강레오셰프님의 크림치킨스튜",
+            "link": "https://www.youtube.com/watch?v=eilhaGtynV4",
+            "category": "양식",
+            "ingredients": [
+                "닭고기",
+                "생크림"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "에어프라이어에 통목살을 굽는 완벽한 시간은?",
+            "link": "https://www.youtube.com/watch?v=D523p6vCejA",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "일본 사람들의 밥도둑",
+            "link": "https://www.youtube.com/watch?v=O6-y-Wyo2zs",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "계란",
+                "대파",
+                "마늘",
+                "간장",
+                "맛술",
+                "설탕"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "치킨집 사장님 저를 미워하지 마세요.",
+            "link": "https://www.youtube.com/watch?v=U05GqXtQWRw",
+            "category": "기타",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "지코바가 이 영상을 싫어합니다",
+            "link": "https://www.youtube.com/watch?v=9IUgUe7TnuM",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "떡",
+                "청양고추",
+                "깨",
+                "간장",
+                "설탕",
+                "고춧가루",
+                "굴소스",
+                "케첩",
+                "고추장",
+                "마늘"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "류수영 만원 닭도리탕 칼칼하고 진한 국물로 걸쭉한 닭볶음탕 레시피! #만원레시피 #류수영 #만원닭볶음탕",
+            "link": "https://www.youtube.com/watch?v=iFo-J-nYsvk",
+            "category": "한식",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "정말 믿을 수 없이 너무 맛있습니다.",
+            "link": "https://www.youtube.com/watch?v=SIREFCEBE_I",
+            "category": "기타",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "배달비로 다섯배 먹는 음식?",
+            "link": "https://www.youtube.com/watch?v=rOquvC3CS18",
+            "category": "한식",
+            "ingredients": [
+                "연어",
+                "참기름",
+                "마늘",
+                "소금",
+                "치즈",
+                "김",
+                "상추",
+                "계란"
+            ],
+            "matched_ingredients": [
+                "연어"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "크림치즈계의 게임체인저",
+            "link": "https://www.youtube.com/watch?v=h9lTJB-BZ0s",
+            "category": "디저트",
+            "ingredients": [
+                "치즈",
+                "딸기",
+                "블루베리",
+                "요거트"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "사장님 얼굴걸고 판매하는 쿠팡 삼겹살 진짜 맛있을까?",
+            "link": "https://www.youtube.com/watch?v=0Z7w5P-gT9A",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "10kg 뺄때 먹은 대체음식",
+            "link": "https://www.youtube.com/watch?v=jvIJ0VDCc38",
+            "category": "기타",
+            "ingredients": [
+                "두부",
+                "닭고기",
+                "만두",
+                "어묵",
+                "치즈"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "돼지고기 목살 세일하면 무조건 사오셔야합니다.",
+            "link": "https://www.youtube.com/watch?v=Md8wqavBliQ",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "식어도 맛있는 끝판왕 항정살 수육 레시피",
+            "link": "https://www.youtube.com/watch?v=s4hbAhzpZeM",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "일본에서 돼지목살을 제일 맛있게 먹는 법",
+            "link": "https://www.youtube.com/watch?v=sN2PDeYVipw",
+            "category": "일식",
+            "ingredients": [
+                "양배추",
+                "마늘",
+                "돼지고기",
+                "소금",
+                "후추",
+                "전분가루",
+                "간장",
+                "굴소스",
+                "맛술"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "삼겹살 + 숙주 = 돈코츠 라멘",
+            "link": "https://www.youtube.com/watch?v=AOsPJNjuR-s",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "콩나물/숙주",
                 "밥(쌀)"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "여름에 불 쓰지 마세요",
-            "link": "https://www.youtube.com/watch?v=Sqaeh_PnM2E",
+            "title": "10분! NO오븐 딸기케이크🍓지금 안만들면 손해",
+            "link": "https://www.youtube.com/watch?v=KGexRpKMdZE",
+            "category": "디저트",
+            "ingredients": [
+                "딸기",
+                "생크림",
+                "요거트",
+                "설탕"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "버터떡이고 뭐고 이게 최고입니다",
+            "link": "https://www.youtube.com/watch?v=gxYdRsfAFhI",
+            "category": "디저트",
+            "ingredients": [
+                "요거트",
+                "딸기",
+                "블루베리",
+                "바나나",
+                "코코아파우더"
+            ],
+            "matched_ingredients": [
+                "딸기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "라면보다 쉬운 3분컷 돼지국밥",
+            "link": "https://www.youtube.com/watch?v=8h1tBs3ExYo",
             "category": "한식",
             "ingredients": [
-                "양배추",
-                "두부",
-                "참치",
-                "밥(쌀)",
-                "참기름",
-                "소금",
-                "된장",
-                "고추장",
-                "마늘",
-                "깨",
-                "청양고추"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "여름에도 겨울에도 계속 먹게 될",
-            "link": "https://www.youtube.com/watch?v=e_nOyQQIPaQ",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "양배추",
-                "버섯",
-                "라이스페이퍼"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "라이스페이퍼 이렇게 드셔보세요",
-            "link": "https://www.youtube.com/watch?v=DF-pgXYed0U",
-            "category": "기타",
-            "ingredients": [
-                "라이스페이퍼",
-                "마요네즈",
-                "설탕",
-                "버터",
-                "참치",
-                "대파",
-                "당면"
-            ],
-            "matched_ingredients": [
-                "참치"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "소스에 진심인 일본ㄷㄷ",
-            "link": "https://www.youtube.com/watch?v=jiRd1Jd-zEY",
-            "category": "일식",
-            "ingredients": [
-                "양배추",
-                "된장",
-                "명란",
-                "마요네즈",
-                "계란",
-                "밥(쌀)",
-                "간장",
-                "잼",
-                "소고기",
-                "두부",
-                "미역",
-                "콩나물/숙주"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "이거 먹고 3kg 안빠지면 책임은 못 짐 차돌박이 들기름 막송이 모던한담",
-            "link": "https://www.youtube.com/watch?v=t5iqzggVf0M",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "버섯",
-                "쪽파",
-                "김",
-                "깨"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "아침밥 귀찮은 날 이거 하나면 끝이에요💛 김밥집에선 절대 안파는 조합🍙 #집밥 #김밥 #집김밥 #마늘쫑 #제철요리 #아침밥 #먹방 #브이로그",
-            "link": "https://www.youtube.com/watch?v=7Fp3SOB9mXE",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "밥(쌀)",
-                "김",
-                "간장",
-                "맛술",
-                "된장",
-                "계란",
-                "소금"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "이거 조합 미쳤다..! 차돌박이양배추메밀면 모던한담",
-            "link": "https://www.youtube.com/watch?v=s0KfFtCe_sU",
-            "category": "일식",
-            "ingredients": [
-                "소고기",
-                "양배추",
-                "소금",
-                "쪽파",
+                "돼지고기",
+                "미나리",
                 "식초",
-                "설탕",
-                "깨"
+                "밥(쌀)",
+                "소금",
+                "후추"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "미국 소스시장을 씹어먹은 마법의 소스",
+            "link": "https://www.youtube.com/watch?v=GPeF16iUHNo",
+            "category": "양식",
+            "ingredients": [
+                "닭고기",
+                "우유"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "밥솥으로 이게 가능? 올 여름 최고의 보양식",
+            "link": "https://www.youtube.com/watch?v=0TTbsjJq1MQ",
+            "category": "한식",
+            "ingredients": [
+                "밥(쌀)",
+                "닭고기",
+                "대파",
+                "마늘",
+                "양파",
+                "양배추",
+                "쪽파",
+                "고춧가루",
+                "참기름",
+                "깨",
+                "오이",
+                "무"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "상하이가면 꼭 먹어야되는 과일크림치즈모찌?!",
+            "link": "https://www.youtube.com/watch?v=qpxxjDeU-ig",
+            "category": "디저트",
+            "ingredients": [
+                "초콜릿",
+                "치즈",
+                "딸기",
+                "우유"
+            ],
+            "matched_ingredients": [
+                "딸기"
             ],
             "match_count": 1
         },
@@ -8025,22 +8400,7 @@ window.EMART_LEAFLET_DATA = {
                 "밥(쌀)"
             ],
             "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "2년 만에 찾은 인생 덮밥",
-            "link": "https://www.youtube.com/watch?v=rX7tvm_viIA",
-            "category": "일식",
-            "ingredients": [
-                "소고기",
-                "양파",
-                "청양고추",
-                "계란"
-            ],
-            "matched_ingredients": [
-                "소고기"
+                "연어"
             ],
             "match_count": 1
         },
@@ -8058,83 +8418,189 @@ window.EMART_LEAFLET_DATA = {
                 "버터"
             ],
             "matched_ingredients": [
-                "파프리카"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "다른 반찬 필요없다",
-            "link": "https://www.youtube.com/watch?v=H5_Cy3eLK3Y",
+            "title": "육즙팡팡 겉바속촉 통삼겹구이 황금레시피",
+            "link": "https://www.youtube.com/watch?v=VHko73awqtQ",
             "category": "한식",
             "ingredients": [
-                "소고기",
-                "대파",
-                "양파",
-                "된장",
-                "고추장",
-                "버섯",
-                "두부",
-                "마늘",
-                "고춧가루"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "찜기 없이 우삼겹찜 만들기",
-            "link": "https://www.youtube.com/watch?v=HQXZBGbjsSE",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "버섯",
-                "콩나물/숙주",
-                "후추",
-                "청양고추",
-                "간장",
-                "설탕",
-                "식초"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "채소 싫어해도 순삭하는 전자레인지 라따뚜이🩷",
-            "link": "https://www.youtube.com/watch?v=VdhPq_nSRvA",
-            "category": "양식",
-            "ingredients": [
-                "애호박",
-                "가지",
-                "토마토",
-                "버섯",
-                "마늘",
+                "돼지고기",
                 "소금",
                 "후추",
-                "치즈",
-                "파프리카",
-                "당근",
-                "스팸(햄)"
+                "레몬(레몬즙)",
+                "마늘",
+                "식초",
+                "식용유",
+                "계란"
             ],
             "matched_ingredients": [
-                "파프리카"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "20년 주방이모의 소름 돋는 초간단 요리 꿀팁",
-            "link": "https://www.youtube.com/watch?v=paK1u-XfyXQ",
-            "category": "기타",
+            "title": "원팬 제육덮밥 맛집급 레시피",
+            "link": "https://www.youtube.com/watch?v=gO80YJHrKVk",
+            "category": "한식",
             "ingredients": [
+                "돼지고기",
+                "식용유",
+                "마늘",
+                "대파",
                 "양파",
-                "감자",
-                "고구마",
-                "파프리카"
+                "양배추",
+                "간장",
+                "고추장",
+                "설탕",
+                "고춧가루",
+                "참기름"
             ],
             "matched_ingredients": [
-                "파프리카"
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "뼈 쏙빠지는 등갈비찜 만드는 법",
+            "link": "https://www.youtube.com/watch?v=xyjizsgkZPA",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "간장",
+                "설탕",
+                "굴소스",
+                "대파",
+                "양파",
+                "마늘",
+                "참기름",
+                "청양고추",
+                "깨"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "운동하고 치킨으로 단백질 채우는 여자 #치킨레시피",
+            "link": "https://www.youtube.com/watch?v=eUAZegG8GA4",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "굴소스",
+                "마요네즈",
+                "마늘",
+                "설탕",
+                "고춧가루",
+                "케첩",
+                "후추",
+                "전분가루"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "사먹으면2만원 원가 3천원?!🫢",
+            "link": "https://www.youtube.com/watch?v=TJUuCHrEASg",
+            "category": "일식",
+            "ingredients": [
+                "돼지고기",
+                "쪽파",
+                "버섯",
+                "콩나물/숙주",
+                "마늘",
+                "라면",
+                "김",
+                "계란"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "1시간 들여 8끼 만들기!",
+            "link": "https://www.youtube.com/watch?v=RMxUgFzHOVQ",
+            "category": "양식",
+            "ingredients": [
+                "양파",
+                "닭고기",
+                "또띠아",
+                "치즈",
+                "소금"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "사레레 더 맛있게 먹는법",
+            "link": "https://www.youtube.com/watch?v=dAp8Y2Oo6RQ",
+            "category": "기타",
+            "ingredients": [
+                "닭고기",
+                "고구마"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "원팬 기사식당 돼지불백 레시피 저메추 Easy One-Pan Korean Pork Bulgogi Recipe",
+            "link": "https://www.youtube.com/watch?v=oigastAaXHY",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "설탕",
+                "간장",
+                "맛술",
+                "마늘",
+                "후추",
+                "참기름"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "이렇게만 하면 갈비 맛 밀프렙 무조건 성공",
+            "link": "https://www.youtube.com/watch?v=keJ6esX3ky4",
+            "category": "한식",
+            "ingredients": [
+                "밥(쌀)",
+                "돼지고기",
+                "양배추",
+                "소금",
+                "간장",
+                "굴소스",
+                "맛술",
+                "참기름",
+                "마늘",
+                "후추",
+                "대파"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "갑자기 치킨 땡길때",
+            "link": "https://www.youtube.com/watch?v=K_HfJ3hFSXs",
+            "category": "기타",
+            "ingredients": [
+                "닭고기"
+            ],
+            "matched_ingredients": [
+                "닭고기"
             ],
             "match_count": 1
         },
@@ -8161,100 +8627,231 @@ window.EMART_LEAFLET_DATA = {
                 "깨"
             ],
             "matched_ingredients": [
-                "소고기"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "바쁜 엄마를 위한 밀프렙볼🍙",
-            "link": "https://www.youtube.com/watch?v=I1Pmn0JNZBk",
+            "title": "파닭 치킨 튀기지 않는 레시피 Homemade Padak Recipe Korean Fried Chicken",
+            "link": "https://www.youtube.com/watch?v=_pd3aGZd9Ok",
             "category": "한식",
             "ingredients": [
-                "밥(쌀)",
-                "당근",
-                "무",
-                "버섯",
-                "콩나물/숙주",
-                "부추",
-                "참기름",
-                "소고기",
-                "고추장",
-                "맛술",
-                "설탕",
-                "간장",
-                "마늘",
-                "계란"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "만원도 안되는 가격으로 13인분 만들었어요(쩌렁!!)",
-            "link": "https://www.youtube.com/watch?v=B78Jbugj5v0",
-            "category": "한식",
-            "ingredients": [
-                "양배추",
-                "버섯",
+                "닭고기",
                 "대파",
-                "청양고추",
-                "된장",
-                "마늘",
-                "고춧가루",
-                "소금",
-                "소고기",
-                "두부",
-                "감자",
-                "무"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "초간단 1인 샤브샤브 Quick & Easy single-serve Shabu #초간단저녁메뉴 #자취요리 #국물요리 #간단요리 #간단한끼 #간식레시피 #간단한그릇요리 #미국직장인",
-            "link": "https://www.youtube.com/watch?v=Ux6z7Ca7rpM",
-            "category": "일식",
-            "ingredients": [
-                "소고기",
-                "양배추",
-                "당근",
-                "애호박",
-                "버섯",
-                "양파",
                 "간장",
-                "식초",
-                "쪽파",
                 "머스터드",
-                "깨"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "죄책감없는 속세의 맛",
-            "link": "https://www.youtube.com/watch?v=jHG-fd55Q_I",
-            "category": "한식",
-            "ingredients": [
-                "소면",
-                "소고기",
-                "오이",
-                "양파",
-                "깨",
-                "간장",
-                "식초",
-                "설탕",
-                "고춧가루",
-                "마늘",
                 "소금",
                 "후추"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "참소스 닭갈비 덮밥 레시피 고기 소스 활용 Korean Chicken Galbi Rice Bowl Recipe",
+            "link": "https://www.youtube.com/watch?v=zaO7vOYJiQA",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "마늘",
+                "대파",
+                "소금"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "초간단 10분 끓이는 돼지 김치 짜글이 How to Make Korean Kimchi Stew Recipe",
+            "link": "https://www.youtube.com/watch?v=hNvfAMxAki0",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기",
+                "대파",
+                "김치",
+                "고춧가루",
+                "간장",
+                "참기름",
+                "계란",
+                "김"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "닭날개 이 조합 미쳤어요… #초간단술안주 #맥주안주 #소주안주 #먹방 #야식메뉴 #초간단아침메뉴 #자취요리 #간단요리 #간단한끼 #디저트레시피 #간식레시피 #간단한그릇요리",
+            "link": "https://www.youtube.com/watch?v=f35gaj7vZmo",
+            "category": "양식",
+            "ingredients": [
+                "닭고기",
+                "버터",
+                "마요네즈",
+                "소금",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "이거 알면 치킨 못 시켜요 닭다리 대파덮밥!",
+            "link": "https://www.youtube.com/watch?v=pd9dMQPATG4",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "대파",
+                "버터",
+                "간장",
+                "굴소스",
+                "맛술",
+                "마늘",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "닭가슴살로 이게 된다고? NO밀가루 NO식용유! 바삭 치킨까스",
+            "link": "https://www.youtube.com/watch?v=4fNnx3qv-XY",
+            "category": "일식",
+            "ingredients": [
+                "닭고기",
+                "치즈",
+                "시금치",
+                "토마토",
+                "소금",
+                "후추",
+                "양파",
+                "버섯"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "이 치밥 밀프렙은 안질립니다",
+            "link": "https://www.youtube.com/watch?v=BVBFR2jW-kU",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "대파",
+                "소금",
+                "양파",
+                "양배추",
+                "밥(쌀)",
+                "치즈",
+                "식용유",
+                "고춧가루",
+                "고추장",
+                "간장",
+                "굴소스",
+                "케첩",
+                "마늘",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "직장인 도시락 메밀 밀프랩",
+            "link": "https://www.youtube.com/watch?v=cN3HiWPnQys",
+            "category": "일식",
+            "ingredients": [
+                "닭고기",
+                "쪽파",
+                "오이",
+                "김",
+                "설탕",
+                "깨",
+                "간장",
+                "마늘",
+                "맛술",
+                "소금"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "만원으로 장봐서 5가지 메뉴 만들기",
+            "link": "https://www.youtube.com/watch?v=4S1P1z5AisQ",
+            "category": "한식",
+            "ingredients": [
+                "애호박",
+                "소금",
+                "전분가루",
+                "계란",
+                "대파",
+                "마늘",
+                "버섯",
+                "고춧가루",
+                "두부",
+                "양파",
+                "당근",
+                "부추",
+                "밥(쌀)",
+                "가지",
+                "돼지고기",
+                "맛술",
+                "간장",
+                "참기름",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "-15kg 감량한 다이어터 일주일 밀프렙 만들기 🍙 #asmr #mealprep",
+            "link": "https://www.youtube.com/watch?v=LCdDOKjjwMg",
+            "category": "일식",
+            "ingredients": [
+                "녹차가루(말차)",
+                "김",
+                "쪽파",
+                "명란",
+                "연어"
+            ],
+            "matched_ingredients": [
+                "연어"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "역대급! ‘참소스’ 하나로 끝내는 동파육급 쫀득쫀득 오겹살",
+            "link": "https://www.youtube.com/watch?v=HkQ7NbTttxk",
+            "category": "한식",
+            "ingredients": [
+                "양파",
+                "돼지고기",
+                "설탕"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "삼겹살 기름이 많이 나오면 신나는 아빠",
+            "link": "https://www.youtube.com/watch?v=NTbkTG0WAC0",
+            "category": "한식",
+            "ingredients": [
+                "돼지고기"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
             ],
             "match_count": 1
         },
@@ -8277,154 +8874,290 @@ window.EMART_LEAFLET_DATA = {
                 "식초"
             ],
             "matched_ingredients": [
-                "파프리카"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "진짜 쉬운데 있어보이는 찌개 #레시피",
-            "link": "https://www.youtube.com/watch?v=nCa8eN_5Qyk",
+            "title": "한번 배달비로 18인분 2주치 도시락",
+            "link": "https://www.youtube.com/watch?v=kPdL8RMN1a4",
+            "category": "기타",
+            "ingredients": [
+                "토마토",
+                "두부",
+                "가지",
+                "애호박",
+                "양파",
+                "닭고기",
+                "전분가루",
+                "간장",
+                "굴소스",
+                "식초",
+                "설탕",
+                "마늘",
+                "청양고추",
+                "맛술",
+                "소면",
+                "치즈",
+                "후추"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "15분컷 4가지맛 치킨밀키트",
+            "link": "https://www.youtube.com/watch?v=pnNgxu28Wt0",
+            "category": "양식",
+            "ingredients": [
+                "닭고기",
+                "소금",
+                "후추",
+                "마늘",
+                "버터",
+                "생크림",
+                "우유",
+                "케첩",
+                "돈까스/스테이크소스",
+                "식초"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "밖에서 사먹지마세요",
+            "link": "https://www.youtube.com/watch?v=i8XGQdFgMXg",
+            "category": "기타",
+            "ingredients": [
+                "새우",
+                "떡",
+                "닭고기",
+                "청양고추",
+                "파스타면",
+                "치즈"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "동인동 찜갈비 스타일 매운삼겹살찜 Easy Korean Spicy Pork Belly Recipe with Lots of Garlic",
+            "link": "https://www.youtube.com/watch?v=lLUQ_bP-TQk",
             "category": "한식",
             "ingredients": [
-                "애호박",
-                "두부",
-                "참치",
+                "돼지고기",
+                "설탕",
                 "양파",
-                "식용유",
+                "간장",
+                "맛술",
+                "굴소스",
+                "후추",
+                "고춧가루",
+                "마늘"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "닭다리살 + 전분 = 15분 치킨",
+            "link": "https://www.youtube.com/watch?v=MKNv7G_yssw",
+            "category": "한식",
+            "ingredients": [
+                "닭고기",
+                "전분가루"
+            ],
+            "matched_ingredients": [
+                "닭고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "배달 고기 다 끊게 만든 무수분 통항정살 데리야끼 간장찜",
+            "link": "https://www.youtube.com/watch?v=t-Pgqg_6IdI",
+            "category": "한식",
+            "ingredients": [
+                "양파",
+                "대파",
+                "돼지고기",
+                "마늘",
+                "간장",
+                "맛술",
+                "굴소스"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "2만원으로 장봐서 추석음식 5가지 만들기",
+            "link": "https://www.youtube.com/watch?v=bBZziustQrQ",
+            "category": "한식",
+            "ingredients": [
+                "소고기",
+                "무",
+                "돼지고기",
+                "당근",
+                "부추",
+                "파프리카",
+                "버섯",
+                "콩나물/숙주",
+                "두부",
                 "마늘",
                 "대파",
-                "청양고추",
-                "고춧가루",
+                "다시마",
+                "후추",
+                "양파",
                 "간장",
                 "소금",
+                "계란",
+                "식용유",
+                "당면",
+                "참기름",
                 "설탕"
             ],
             "matched_ingredients": [
-                "참치"
+                "돼지고기"
             ],
             "match_count": 1
         },
         {
-            "title": "요즘 저희 부부 최애 야식💛 차돌박이 참나물 파스타🍝 #집밥 #부부 #야식 #차돌박이 #파스타 #육퇴 #먹방 #브이로그",
-            "link": "https://www.youtube.com/watch?v=UkB1aB8e4u4",
-            "category": "양식",
+            "title": "쫀득한 메추리알찜닭! 이 까만가루를 넣어보세요!!",
+            "link": "https://www.youtube.com/watch?v=cKD_qGWepeA",
+            "category": "한식",
             "ingredients": [
-                "파스타면",
-                "소고기",
-                "대파",
+                "닭고기",
+                "계란",
+                "당면",
                 "양배추",
-                "마늘",
                 "간장",
+                "맛술",
+                "설탕",
+                "마늘",
+                "짜장가루(춘장)",
+                "소금",
                 "후추"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "양배추가 남아돈다구요? #레시피",
-            "link": "https://www.youtube.com/watch?v=tlebZj9IJHA",
+            "title": "라면보다 쉬운 순두부찌개밀프렙! #맛보장 #5분컷",
+            "link": "https://www.youtube.com/watch?v=mLiCmyLsf6g",
             "category": "한식",
             "ingredients": [
-                "양배추",
-                "참치",
-                "밥(쌀)",
-                "계란",
-                "김",
+                "돼지고기",
+                "양파",
+                "대파",
+                "청양고추",
+                "버섯",
+                "애호박",
+                "마늘",
+                "식용유",
                 "참기름",
                 "고춧가루",
+                "간장",
+                "맛술",
+                "설탕",
+                "후추",
+                "조개",
+                "오징어",
+                "두부",
+                "계란"
+            ],
+            "matched_ingredients": [
+                "돼지고기"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "7시 출근하는... 원팬 유린기라이스볼! #bearwife",
+            "link": "https://www.youtube.com/watch?v=JsSlS9EycDQ",
+            "category": "중식",
+            "ingredients": [
+                "닭고기",
+                "콩나물/숙주",
+                "밥(쌀)",
+                "대파",
+                "식용유",
+                "전분가루",
+                "소금",
+                "후추",
+                "간장",
                 "식초",
+                "설탕",
+                "레몬(레몬즙)",
                 "마늘",
-                "깨"
+                "청양고추"
             ],
             "matched_ingredients": [
-                "참치"
+                "닭고기"
             ],
             "match_count": 1
         },
         {
-            "title": "등촌 샤브샤브 싱크로율 99% 초간단 레시피?!",
-            "link": "https://www.youtube.com/watch?v=2kkevr9pMBM",
-            "category": "한식",
+            "title": "연어초밥 쉽게 만드는 법 최최최종본 #bearwife",
+            "link": "https://www.youtube.com/watch?v=-qtKMMCKLdg",
+            "category": "일식",
             "ingredients": [
-                "멸치",
-                "미나리",
-                "소고기"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "휘리릭 만드는데, 정말 맛있는 계란 만둣국",
-            "link": "https://www.youtube.com/watch?v=x8BcUorA6AI",
-            "category": "한식",
-            "ingredients": [
-                "만두",
-                "소고기",
+                "연어",
                 "소금",
-                "간장",
-                "마늘",
+                "다시마",
+                "밥(쌀)",
+                "식초",
+                "설탕",
+                "간장"
+            ],
+            "matched_ingredients": [
+                "연어"
+            ],
+            "match_count": 1
+        },
+        {
+            "title": "새벽에 일어나 아침·점심·저녁 한 번에 만들기",
+            "link": "https://www.youtube.com/watch?v=GNo8aZCcvyY",
+            "category": "한식",
+            "ingredients": [
+                "밥(쌀)",
+                "닭고기",
+                "고구마",
+                "당근",
                 "계란",
-                "대파",
-                "후추",
-                "참기름"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "갈비살 완벽 손질 소분법!! #압도적가성비",
-            "link": "https://www.youtube.com/watch?v=M-T9wFcJics",
-            "category": "기타",
-            "ingredients": [
-                "소고기"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "퇴근 10분전 재료 3가지만 준비하세요 #레시피",
-            "link": "https://www.youtube.com/watch?v=KhnXAPJ7RuI",
-            "category": "한식",
-            "ingredients": [
-                "소고기",
-                "마늘",
-                "굴소스",
                 "소금",
-                "후추",
-                "대파",
-                "식용유"
-            ],
-            "matched_ingredients": [
-                "소고기"
-            ],
-            "match_count": 1
-        },
-        {
-            "title": "이 날씨에 꼭 먹어야 되는 15분컷 등촌맛 수제비 #레시피",
-            "link": "https://www.youtube.com/watch?v=VafXvRl_dh8",
-            "category": "한식",
-            "ingredients": [
-                "미나리",
-                "소고기",
+                "어묵",
+                "양파",
+                "소시지",
+                "파프리카",
+                "당면",
                 "버섯",
-                "대파",
-                "고춧가루",
-                "간장",
-                "마늘",
                 "고추장",
-                "된장",
-                "후추"
+                "간장",
+                "굴소스",
+                "설탕",
+                "마늘",
+                "쪽파",
+                "참기름",
+                "깨",
+                "칠리소스",
+                "요거트",
+                "마요네즈",
+                "머스터드",
+                "후추",
+                "치즈",
+                "상추",
+                "토마토",
+                "애호박"
             ],
             "matched_ingredients": [
-                "소고기"
+                "닭고기"
             ],
             "match_count": 1
         }
